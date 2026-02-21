@@ -1,0 +1,4 @@
+invoke-static {p0}, Lcom/example/bubbletouchapp/BubbleView;->getCheck(Landroid/content/Context;)V
+
+
+invoke-static {p0}, Lcom/satikhelp/BubbleView;->getCheck(Landroid/content/Context;)V
